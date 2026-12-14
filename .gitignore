@@ -1,0 +1,23 @@
+# Excluded presentation slides and original unredacted course notebook
+*.pdf
+Project_CS240_พิสุเกะ_Final_650101.ipynb
+
+# Raw/cleaned datasets and saved model binaries
+datasets/
+models/
+*.csv
+*.parquet
+*.joblib
+*.pkl
+*.h5
+
+# Python, Jupyter, and local environment files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.ttf

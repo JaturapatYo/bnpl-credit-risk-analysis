@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+joblib
+# gradio  # optional, only needed for the local Step 7.3 prototype
